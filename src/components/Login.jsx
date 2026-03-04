@@ -35,7 +35,8 @@ const Login = () => {
       });
     } else {
       const userRole = data.user?.user_metadata?.role || 'student';
-      const fullName = data.user?.user_metadata?.full_name || 'User';
+      const fullName = data.user?.user_metadata?.display_name || 'User';
+      
 
       Swal.fire({
         title: 'Login Successful!',

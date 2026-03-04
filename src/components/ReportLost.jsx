@@ -23,7 +23,8 @@ const ReportLost = () => {
                 description: desc,
                 category: category,
                 urgency: urgency,
-                color: color
+                color: color,
+                status:'Lost'
             }])
         if (error) {
             console.log(error, error.message);

@@ -50,7 +50,7 @@ const navigate  =useNavigate()
                                     <p className="small fw-bold mb-1" style={{ fontSize: '11px' }}>Tech Workshop</p>
                                     <div className="d-flex justify-content-between align-items-center">
                                         <span className="text-muted" style={{ fontSize: '9px' }}>June 15</span>
-                                        <Button size="sm" variant="success" className="py-2 px-3" style={{ fontSize: '9px' }}>
+                                        <Button onClick={() => navigate('/RegForm')}  size="sm" variant="success" className="py-2 px-3" style={{ fontSize: '9px' }}>
                                             Register
                                         </Button>
                                     </div>

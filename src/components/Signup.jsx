@@ -13,14 +13,22 @@ const Signup = () => {
     const [role, setRole] = useState('student'); 
   const handleSubmit = async (e) => {
     e.preventDefault()
+      // console.log('this is name',username);
+
 
     const { data, error } = await supabase.auth.signUp({
       email,
       password,
       options: {
-        full_name: username,
-        data: { role: role }
+       
+        data: { 
+          display_name: username,
+          role: role
+
+         }
+        
       }
+      
     })
     if (!email || !password||!username) {
       Swal.fire({
@@ -30,7 +38,9 @@ const Signup = () => {
       });
       return;
     }
-    console.log(email, password);
+    console.log(email, password)
+    console.log('nameeee',username);
+    ;
     if (error) {
       Swal.fire({
         icon: "error",
